@@ -1,0 +1,152 @@
+{
+  "model": "janus/1",
+  "environment": {
+    "cpu": "Intel(R) Core(TM) i7-14650HX",
+    "logicalProcessors": 24,
+    "platform": "win32",
+    "release": "10.0.26300",
+    "arch": "x64",
+    "node": "v26.13.1",
+    "memoryGiB": 15.71
+  },
+  "base": {
+    "name": "Port Aurora",
+    "seed": 2049,
+    "population": 5000,
+    "preset": "delta"
+  },
+  "samples": 3,
+  "days": 30,
+  "summary": "median",
+  "scaling": [
+    {
+      "population": 100,
+      "createMs": 0.212,
+      "simulateMs": 1.019,
+      "daysPerSecond": 29429.076,
+      "encodeMs": 0.339,
+      "decodeMs": 0.186,
+      "cloneMs": 0.52,
+      "snapshotBytes": 71140
+    },
+    {
+      "population": 1000,
+      "createMs": 0.733,
+      "simulateMs": 6.499,
+      "daysPerSecond": 4615.953,
+      "encodeMs": 1.119,
+      "decodeMs": 0.627,
+      "cloneMs": 1.592,
+      "snapshotBytes": 300793
+    },
+    {
+      "population": 5000,
+      "createMs": 2.792,
+      "simulateMs": 28.631,
+      "daysPerSecond": 1047.819,
+      "encodeMs": 3.216,
+      "decodeMs": 2.344,
+      "cloneMs": 6.214,
+      "snapshotBytes": 1328512
+    },
+    {
+      "population": 10000,
+      "createMs": 7.505,
+      "simulateMs": 61.289,
+      "daysPerSecond": 489.484,
+      "encodeMs": 5.967,
+      "decodeMs": 4.512,
+      "cloneMs": 11.581,
+      "snapshotBytes": 2614274
+    },
+    {
+      "population": 50000,
+      "createMs": 40.5,
+      "simulateMs": 293.691,
+      "daysPerSecond": 102.148,
+      "encodeMs": 30.157,
+      "decodeMs": 22.735,
+      "cloneMs": 64.762,
+      "snapshotBytes": 12970333
+    },
+    {
+      "population": 100000,
+      "createMs": 61.209,
+      "simulateMs": 588.017,
+      "daysPerSecond": 51.019,
+      "encodeMs": 59.812,
+      "decodeMs": 54.253,
+      "cloneMs": 135.409,
+      "snapshotBytes": 25920928
+    }
+  ],
+  "showcase": {
+    "experimentMs": 640.063,
+    "encodeMs": 0.027,
+    "restoreMs": 1296.121,
+    "dnaBytes": 1581
+  },
+  "outcomes": [
+    {
+      "seed": 2049,
+      "arm": "Baseline",
+      "metrics": {
+        "day": 210,
+        "savings": 7235.14,
+        "income": 96,
+        "unemployment": 2.5,
+        "revenue": 612099.97,
+        "spending": 40670.33,
+        "balance": 4514787.88,
+        "wellbeing": 86.79,
+        "commute": 34.99,
+        "emissions": 7127.15,
+        "car": 2556,
+        "transit": 1804,
+        "walk": 515,
+        "home": 125
+      }
+    },
+    {
+      "seed": 2049,
+      "arm": "Fuel shock",
+      "metrics": {
+        "day": 210,
+        "savings": 7148.78,
+        "income": 93.46,
+        "unemployment": 4.96,
+        "revenue": 599542.87,
+        "spending": 46014.6,
+        "balance": 4017191.19,
+        "wellbeing": 85.64,
+        "commute": 36.99,
+        "emissions": 4834.88,
+        "car": 1587,
+        "transit": 2500,
+        "walk": 665,
+        "home": 248
+      }
+    },
+    {
+      "seed": 2049,
+      "arm": "Free transit",
+      "metrics": {
+        "day": 210,
+        "savings": 7244.66,
+        "income": 94.42,
+        "unemployment": 4.02,
+        "revenue": 607706.42,
+        "spending": 52532.54,
+        "balance": 2680220.86,
+        "wellbeing": 86.02,
+        "commute": 36.39,
+        "emissions": 6104.44,
+        "car": 1790,
+        "transit": 2500,
+        "walk": 509,
+        "home": 201
+      }
+    }
+  ],
+  "peakProcessMiB": 535.1
+}

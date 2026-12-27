@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 730" width="1200" height="730" role="img" aria-labelledby="title desc">
+  <title id="title">JANUS architecture</title>
+  <desc id="desc">The interface sends actions to a Web Worker. The worker manages a deterministic daily simulation and returns snapshots. The interface displays buildings in Three.js, compares timelines, exports reports and stores replay instructions locally.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerHeight="6" markerWidth="6">
+      <path fill="#8ea8c6" d="M0 0 10 5 0 10Z"/>
+    </marker>
+    <marker id="return" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerHeight="6" markerWidth="6">
+      <path fill="#b79aff" d="M0 0 10 5 0 10Z"/>
+    </marker>
+    <marker id="send" viewBox="0 0 10 10" refX="9" refY="5" orient="auto-start-reverse" markerHeight="6" markerWidth="6">
+      <path fill="#62e8ff" d="M0 0 10 5 0 10Z"/>
+    </marker>
+    <style>
+      text{fill:#f3f7ff;font-family:"Segoe UI",Arial,sans-serif;font-size:21px}
+      .small{font-size:16px;letter-spacing:2px;fill:#a0b2c7;font-family:Consolas,monospace}
+      .head{font-size:25px;font-weight:600;letter-spacing:-.5px}
+      .detail{fill:#baccde;font-size:19px}
+      .line{fill:none;stroke:#8ea8c6;stroke-width:2.2;marker-end:url(#arrow)}
+      .box{fill:#0f1b2c;stroke:#2f4258;stroke-width:1.5}
+      .icon{fill:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect width="1200" height="730" rx="18" fill="#070f19"/>
+  <g transform="translate(36 29) scale(.82)">
+    <path fill="#55eaff" d="M8 18 29 6v35L18 48 8 42l12-7V21L8 28Z"/>
+    <path fill="#afbcff" d="m56 46-21 12V23l11-7 10 6-12 7v14l12-7Z"/>
+  </g>
+  <text x="112" y="66" style="font-weight:600;font-size:31px;letter-spacing:-.75px">How JANUS runs a city</text>
+  <text x="1152" y="62" text-anchor="end" class="small">BROWSER  /  WINDOWS WEBVIEW2</text>
+  <path d="M42 97H1158" stroke="#293c52"/>
+  <text x="44" y="147" class="small" style="fill:#62e8ff">MAIN THREAD</text>
+  <text x="600" y="147" class="small" text-anchor="middle">MESSAGES</text>
+  <text x="744" y="147" class="small" style="fill:#b79aff">WEB WORKER</text>
+  <g transform="translate(44 172)">
+    <rect width="412" height="245" rx="14" class="box" style="stroke:#467d91"/>
+    <g class="icon" stroke="#62e8ff" transform="translate(25 24)">
+      <rect width="30" height="25" rx="3"/><path d="M0 7H30M20 7V25"/>
+    </g>
+    <text x="70" y="45" class="head">React interface</text>
+    <text x="25" y="87" class="detail">Choose a seed, policy or branch.</text>
+    <text x="25" y="117" class="detail">Inspect residents and compare results.</text>
+    <path d="M25 144H387" stroke="#30475d"/>
+    <text x="25" y="181" font-weight="600">Snapshot cache</text>
+    <text x="25" y="215" class="detail">Keep unchanged timelines in memory.</text>
+  </g>
+  <g text-anchor="middle">
+    <text x="600" y="226" style="fill:#62e8ff">Actions</text>
+    <path d="M456 247H741" fill="none" stroke="#62e8ff" stroke-width="2.4" marker-end="url(#send)"/>
+    <text x="600" y="326" style="fill:#cbb7ff">Progress and snapshots</text>
+    <path d="M744 347H459" fill="none" stroke="#b79aff" stroke-width="2.4" marker-end="url(#return)"/>
+  </g>
+  <g transform="translate(744 172)">
+    <rect width="412" height="245" rx="14" class="box" style="stroke:#7467a6"/>
+    <g class="icon" stroke="#b79aff" transform="translate(26 24)">
+      <circle cx="4" cy="4" r="4"/><circle cx="4" cy="24" r="4"/><circle cx="24" cy="4" r="4"/>
+      <path d="M4 8V20M24 8Q24 14 14 14T4 20"/>
+    </g>
+    <text x="70" y="45" class="head">Universe manager</text>
+    <text x="25" y="87" class="detail">Fork isolated worlds and run trials.</text>
+    <text x="25" y="117" class="detail">Replay a seed and dated decisions.</text>
+    <path d="M25 144H387" stroke="#30475d"/>
+    <text x="25" y="181" font-weight="600">Simulation engine</text>
+    <text x="25" y="215" class="detail">Settle households and firms daily.</text>
+  </g>
+  <path class="line" d="M219 417V513"/>
+  <path class="line" d="M290 417V464H604V513"/>
+  <path class="line" d="M358 417V441H981V513" marker-start="url(#arrow)"/>
+  <g class="box">
+    <rect x="44" y="516" width="349" height="169" rx="12"/>
+    <rect x="425" y="516" width="350" height="169" rx="12"/>
+    <rect x="807" y="516" width="349" height="169" rx="12"/>
+  </g>
+  <g class="icon" transform="translate(69 542)" stroke="#62e8ff">
+    <path d="M0 7L13 0 26 7V22L13 29 0 22ZM0 7L13 14 26 7M13 14V29"/>
+  </g>
+  <text x="111" y="566" class="head">City view</text>
+  <text x="69" y="611" class="detail">Three.js draws the city, traffic</text>
+  <text x="69" y="640" class="detail">and building heatmaps.</text>
+  <g class="icon" transform="translate(450 544)" stroke="#ffbc6d">
+    <path d="M0 0V26H29M6 18L14 10 20 16 28 4"/>
+  </g>
+  <text x="493" y="566" class="head">Reports</text>
+  <text x="450" y="611" class="detail">Export daily metrics as CSV</text>
+  <text x="450" y="640" class="detail">and findings as Markdown.</text>
+  <g class="icon" transform="translate(832 543)" stroke="#b79aff">
+    <ellipse cx="14" cy="5" rx="13" ry="5"/>
+    <path d="M1 5V23a13 5 0 0 0 26 0V5M1 14a13 5 0 0 0 26 0"/>
+  </g>
+  <text x="874" y="566" class="head">World DNA</text>
+  <text x="832" y="611" class="detail">Save locally or transfer a</text>
+  <text x="832" y="640" class="detail">scenario as JSON.</text>
+</svg>

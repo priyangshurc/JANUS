@@ -1,0 +1,39 @@
+{
+  "browser": "161.0.8219.4",
+  "viewport": "1600x960, DPR 1, High, full Chromium headless",
+  "startupMs": [
+    714,
+    1015,
+    233
+  ],
+  "frames": {
+    "renderer": [
+      {
+        "fps": 56,
+        "calls": 4
+      },
+      {
+        "fps": 60,
+        "calls": 4
+      },
+      {
+        "fps": 60,
+        "calls": 4
+      },
+      {
+        "fps": 60,
+        "calls": 4
+      },
+      {
+        "fps": 60,
+        "calls": 4
+      }
+    ],
+    "animationCallbacksPerSec": 240.21,
+    "longestCallbackIntervalMs": 5.5,
+    "elapsedMs": 5004,
+    "endDay": 34
+  },
+  "experimentMs": 846,
+  "errors": []
+}

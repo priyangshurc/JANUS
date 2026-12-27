@@ -1,0 +1,88 @@
+{
+  "os": "win32 10.0.26300",
+  "cpu": "Intel(R) Core(TM) i7-14650HX",
+  "chromium": "161.0.8219.4",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "config": {
+    "name": "Port Aurora",
+    "seed": 2049,
+    "population": 5000,
+    "preset": "delta"
+  },
+  "day": 30,
+  "quality": "High",
+  "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4060 Laptop GPU (0x000028A0) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "firstSubmission": {
+    "fps": 0,
+    "calls": 59,
+    "renderer": "WebGL 2",
+    "elapsedMs": 199
+  },
+  "stationary": [
+    {
+      "fps": 60,
+      "calls": 4,
+      "renderer": "WebGL 2",
+      "elapsedMs": 2030
+    },
+    {
+      "fps": 60,
+      "calls": 4,
+      "renderer": "WebGL 2",
+      "elapsedMs": 3047
+    },
+    {
+      "fps": 60,
+      "calls": 4,
+      "renderer": "WebGL 2",
+      "elapsedMs": 4047
+    },
+    {
+      "fps": 60,
+      "calls": 4,
+      "renderer": "WebGL 2",
+      "elapsedMs": 5047
+    },
+    {
+      "fps": 60,
+      "calls": 4,
+      "renderer": "WebGL 2",
+      "elapsedMs": 6063
+    }
+  ],
+  "orbit": [
+    {
+      "fps": 60,
+      "calls": 59,
+      "renderer": "WebGL 2",
+      "elapsedMs": 8084
+    },
+    {
+      "fps": 58,
+      "calls": 59,
+      "renderer": "WebGL 2",
+      "elapsedMs": 9084
+    },
+    {
+      "fps": 60,
+      "calls": 59,
+      "renderer": "WebGL 2",
+      "elapsedMs": 10101
+    },
+    {
+      "fps": 60,
+      "calls": 59,
+      "renderer": "WebGL 2",
+      "elapsedMs": 11101
+    },
+    {
+      "fps": 60,
+      "calls": 59,
+      "renderer": "WebGL 2",
+      "elapsedMs": 12118
+    }
+  ]
+}

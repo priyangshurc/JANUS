@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="444" viewBox="0 0 1440 444" role="img" aria-labelledby="title description">
+  <title id="title">JANUS · One World. Infinite Possibilities.</title>
+  <desc id="description">Three paths diverge above a river flowing through the illustrated Port Aurora skyline.</desc>
+  <defs>
+    <radialGradient id="sky" cx=".73" cy=".61" r=".64">
+      <stop stop-color="#245c86"/><stop offset=".32" stop-color="#163a5c"/><stop offset=".72" stop-color="#0a1728"/><stop offset="1" stop-color="#060e18"/>
+    </radialGradient>
+    <linearGradient id="fade">
+      <stop stop-color="#060e18"/><stop offset=".28" stop-color="#060e18" stop-opacity=".95"/>
+      <stop offset=".52" stop-color="#060e18" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#367597"/><stop offset=".42" stop-color="#174569"/><stop offset="1" stop-color="#13273d"/>
+    </linearGradient>
+    <linearGradient id="water" x2=".06" y2="1">
+      <stop stop-color="#14466a"/><stop offset="1" stop-color="#06101e"/>
+    </linearGradient>
+    <linearGradient id="mirror" x2="0" y2="1">
+      <stop stop-color="#53daff" stop-opacity=".44"/><stop offset="1" stop-color="#7bc5ff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="skyDots" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".95" fill="#c6eeff" opacity=".14"/></pattern>
+    <pattern id="window" width="29" height="36" patternUnits="userSpaceOnUse">
+      <path fill="none" stroke="#79daff" opacity=".8" stroke-width="2.2" d="M1 2h7m2 0h2m5 0h11M4 8h10m4 0h2m4 0h3M1 14h6m4 0h4m2 0h2M0 20h11m4 0h12M4 26h5m2 0h2m3 0h8M1 32h2m3 0h13m6 0h3"/>
+      <path fill="none" stroke="#fece89" stroke-width="1.7" d="M1 8h2M8 14h2m11 0h7M13 20h1M0 26h3m23 0h3M20 32h3"/>
+    </pattern>
+    <pattern id="stars" width="297" height="156" patternUnits="userSpaceOnUse" fill="#c3e6ff">
+      <circle cx="89" cy="132" r=".8"/><circle cx="251" cy="21" r="1"/><circle cx="19" cy="95" r=".7"/><circle cx="172" cy="54" r=".9"/>
+      <circle cx="232" cy="82" r=".6"/><circle cx="56" cy="14" r=".5"/><circle cx="154" cy="112" r=".6"/>
+    </pattern>
+    <pattern id="ripples" width="100" height="23" patternUnits="userSpaceOnUse">
+      <path fill="none" stroke="#091424" stroke-width="2" d="M0 2h29m11 0h60M0 7h5m27 0h47M4 13h49m3 0h40M0 18h15m5 0h56m12 0h12"/>
+      <path fill="none" stroke="#5c99b6" stroke-width=".65" d="M22 9h11M42 21h21M68 5h13"/>
+    </pattern>
+    <g id="distant">
+      <path d="M0 0v-52h31v-14h14v-15h18v49h13v-56h20v-14h19v39h11v13h19v-27h22v20h11v-70h17v74h18v-36h10v-8h29v43h14v-14h18v-26h27V0Z"/>
+      <path d="M12-48h14v43H12zM79-77h9v32h-9zM148-67h14v46h-14zM181-120h12v108h-12zM239-90h10v78h-10z" fill="url(#window)" opacity=".35"/>
+    </g>
+    <g id="block">
+      <path fill="#0b1a2b" d="M0 0v-96l11-6h51V0Z"/>
+      <path fill="url(#glass)" d="M0 0v-96h45V0Z"/>
+      <path fill="url(#window)" d="M2-92h41V0H2Z" opacity=".87"/>
+      <path fill="url(#window)" d="M48-98h12V0H48Z" opacity=".25"/>
+      <path fill="none" stroke="#85c6ed" opacity=".7" d="M0-96h45l17-6M45-95V0"/>
+      <path d="M11-100v-6h19v6ZM33-100v-4h8v4Z" fill="#091c32"/>
+    </g>
+    <g id="spire">
+      <path fill="#112a43" d="M-37 0v-130h7v-54h7v-47h11v-16h22v16h10v46h9v55h8V0Z"/>
+      <path stroke="#a9e4ff" stroke-width="1.8" d="M-2-244v-31"/>
+      <circle cx="-2" cy="-275" r="2" fill="#ffbe80"/>
+      <path fill="url(#glass)" d="M-37 0v-130h7v-54h7v-47H5v47h6v54h6V0Z"/>
+      <path fill="url(#window)" d="M-35 0v-127h7v-55h7v-46H3v46h6v55h6V0Z"/>
+      <path fill="url(#window)" d="M8-228h10v46h8v55h9V0H19v-127h-6v-55H8Z" opacity=".33"/>
+      <g fill="none" stroke="#78dfff">
+        <path stroke-width="1.7" d="M-37 0v-130h7v-54h7v-47H5v47h6v54h6V0"/>
+        <path d="M-23-231h43m-50 47h59m-66 54h74M-37-74h74M-12-231v-16h22v16"/>
+        <path d="M-37-122h54M-37-66h54M-23-223H5M-30-176h41" stroke-width="2.5"/>
+      </g>
+      <path d="M-12-125V0M-25-64V0M-25-124v46M-8-228v40M-14-179v44M1-179v44M3-124v46M3-62V0" stroke="#0c3350" stroke-width="3"/>
+    </g>
+    <g id="shore">
+      <use xlink:href="#block" transform="translate(688 0) scale(.65 .55)"/>
+      <use xlink:href="#block" transform="translate(744 0) scale(.84 .88)"/>
+      <use xlink:href="#block" transform="translate(804 0) scale(.71 1.24)"/>
+      <use xlink:href="#block" transform="translate(852 0) scale(.68 .95)"/>
+      <use xlink:href="#spire" transform="translate(921 0) scale(.86 .72)"/>
+      <use xlink:href="#block" transform="translate(952 0) scale(1.1 1.62)"/>
+      <use xlink:href="#spire" transform="translate(1043 0)"/>
+      <use xlink:href="#block" transform="translate(1083 0) scale(.64 1.35)"/>
+      <use xlink:href="#block" transform="translate(1135 0) scale(.89 1.78)"/>
+      <use xlink:href="#block" transform="translate(1191 0) scale(.87 1.15)"/>
+      <use xlink:href="#block" transform="translate(1249 0) scale(.75 1.33)"/>
+      <use xlink:href="#spire" transform="translate(1358 0) scale(.9 .67)"/>
+      <use xlink:href="#block" transform="translate(1404 0) scale(.65 1.47)"/>
+    </g>
+    <filter id="halo" x="-30%" y="-50%" width="160%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+    <g id="branches" stroke-width="2.5" fill="none">
+      <path d="M-8 358H504C578 358 599 405 722 405H1450" stroke="#b299ff"/>
+      <path d="M500 358C584 358 626 323 697 323H1450" stroke="#ffbc6d"/>
+      <path d="M-8 358H1450" stroke="#62e8ff"/>
+    </g>
+  </defs>
+  <rect width="1440" height="444" fill="url(#sky)"/>
+  <rect width="1440" height="444" fill="url(#skyDots)"/>
+  <rect width="1440" height="326" fill="url(#stars)" opacity=".77"/>
+  <path fill="none" stroke="#8dc7ee" opacity=".12" d="M615 326a424 424 0 0 1 848 0M706 326a333 333 0 1 1 666 0M799 326a240 240 0 1 1 480 0"/>
+  <g transform="translate(0 325)" fill="#142d49">
+    <use xlink:href="#distant" x="509"/>
+    <use xlink:href="#distant" transform="translate(825 0) scale(1 1.42)"/>
+    <use xlink:href="#distant" transform="translate(1138 0) scale(1 1.35)"/>
+    <use xlink:href="#shore"/>
+    <g fill="#0b1b2d">
+      <use xlink:href="#distant" transform="translate(603 0) scale(.8 .58)"/>
+      <use xlink:href="#distant" transform="translate(852 0) scale(1 .71)"/>
+      <use xlink:href="#distant" transform="translate(1162 0) scale(.94 .61)"/>
+    </g>
+    <g fill="none" stroke="#edb16c" stroke-width="2.35" stroke-dasharray="2 2 8 3 1 4 7 8">
+      <path d="M700-7H1440M710-14H1440M800-23H1440M871-32H1350"/>
+    </g>
+  </g>
+  <rect y="325" width="1440" height="119" fill="url(#water)"/>
+  <use xlink:href="#shore" transform="translate(0 327) scale(1 -.46)" opacity=".4"/>
+  <path d="M999 327h76l29 108H962Z" fill="url(#mirror)"/>
+  <rect y="325" width="1440" height="119" fill="url(#ripples)" opacity=".74"/>
+  <rect width="1440" height="444" fill="url(#fade)"/>
+  <use xlink:href="#branches" filter="url(#halo)" opacity=".8"/>
+  <use xlink:href="#branches"/>
+  <g fill="#06121d" stroke-width="2.8">
+    <circle cx="490" cy="358" r="8" stroke="#65e3ff"/>
+    <circle cx="784" cy="323" r="6" stroke="#ffbc6d"/>
+    <circle cx="784" cy="358" r="6" stroke="#65e3ff"/>
+    <circle cx="784" cy="405" r="6" stroke="#b299ff"/>
+  </g>
+  <g transform="translate(70 112) scale(2)">
+  <g id="janus">
+    <path fill="#55eaff" d="M8 18 29 6v35L18 48 8 42l12-7V21L8 28Z"/>
+    <path fill="#afbcff" d="m56 46-21 12V23l11-7 10 6-12 7v14l12-7Z"/>
+    <g fill="#f4f8ff" fill-rule="evenodd" transform="translate(72 16)">
+      <path d="M4 0H24V21C24 28 20 32.5 12 32.5C4 32.5 0 28 0 21V18H6.4V21C6.4 24.9 8.3 26.7 12 26.7S17.6 24.9 17.6 21V5.8H4Z"/>
+      <path d="M34 32L42.7 0H54.3L63 32H56.4L54.5 24.6H42.5L40.6 32ZM44 18.8H53L49.6 5.6H47.4Z"/>
+      <path d="M74 32V0H85L94.8 26H95.4V0H101.8V32H90.8L81 6H80.4V32Z"/>
+      <path d="M114 0H120.4V20.2C120.4 24.7 122.6 26.7 127 26.7S133.6 24.7 133.6 20.2V0H140V20.6C140 28.1 135.2 32.5 127 32.5S114 28.1 114 20.6Z"/>
+      <path d="M151 21.7H157.4C157.7 25.5 160.1 27 164.1 27C168.2 27 170.1 25.4 170.1 22.9C170.1 20.7 168.6 19.7 165 19L161 18.2C154.5 16.9 151.6 14 151.6 9C151.6 3 156.8-.5 163.9-.5C171.2-.5 175.8 3.4 176 10H169.6C169.3 6.5 167.1 5 163.7 5C160.2 5 158.1 6.4 158.1 8.7C158.1 10.8 159.6 11.9 163.1 12.6L167.1 13.4C173.8 14.7 176.6 17.7 176.6 22.6C176.6 28.9 171.8 32.5 164 32.5C156 32.5 151.2 28.7 151 21.7Z"/>
+    </g>
+  </g>
+  </g>
+  <text x="85" y="277" font-family="Segoe UI,Arial,sans-serif" font-size="29" font-weight="400" fill="#c8d9ec">One World. Infinite Possibilities.</text>
+</svg>

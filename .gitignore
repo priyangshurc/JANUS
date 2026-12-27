@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.local/
+releases/
+test-results/
+playwright-report/
+.env
+.env.*
+!.env.example
+*.log
+*.tsbuildinfo
+*.user
+.vscode/
+.DS_Store
+Thumbs.db
+UserData/
+
+# Private workspace notes and draft portfolio materials
+/AGENTS.md
+/PROGRESS.md
+/JANUS_FINAL_REPORT.md
+/docs/PRD.md
+/docs/NEXT_SESSION.md
+/docs/RESUME.md
+/docs/INTERVIEW_PREPARATION.md
+/docs/LINKEDIN_LAUNCH.md
